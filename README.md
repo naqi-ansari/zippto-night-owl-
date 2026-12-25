@@ -9,4 +9,5 @@ India AI Open, Round 2, Data Analyst (Build).
 - `questions.md`: the 12 business questions and the definitions to use.
 
 v1.1 adds `questions.md` and this README. The data files are unchanged from v1.
-Tableau Public : https://public.tableau.com/app/profile/naqi.ansari/viz/NaqiAnsari/ZipptoNightOwl#3
+Tableau Public : https://public.tableau.com/app/profile/naqi.ansari/viz/NaqiAnsari/ZipptoNightOwl
+Key finding: night orders are more on-time (80.3% vs 66.6%) but lose Rs 21.52 per order (day earns Rs 97.17).
